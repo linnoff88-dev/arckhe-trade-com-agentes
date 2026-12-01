@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Trade com Agentes](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Trade com Agentes](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-trade-com-agentes/guia/en/)
 
 > ## ⚠️ Read first: this is a study text, not a recommendation
 >
@@ -16,7 +16,7 @@
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-trade-com-agentes/guia/en/**
 
 ## Where it comes from
 
