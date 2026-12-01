@@ -1,8 +1,8 @@
 ï»¿# Trade com Agentes ê¢â¬â o mêÂ©todo do desafio de 7 dias
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -95,6 +95,6 @@ Projeto de estudo do [ARCKHÉ AI](https://ARCKHÉ AI) êÂ· conteêÂºdo a
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
