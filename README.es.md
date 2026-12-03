@@ -84,4 +84,4 @@ Conclusión del propio autor: 7 sesiones son pocas para decir si la estrategia f
 
 ---
 
-Proyecto de estudio de [ARCKHÉ AI](https://ARCKHÉ AI) · contenido abierto y gratuito.
+Proyecto de estudio de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · contenido abierto y gratuito.

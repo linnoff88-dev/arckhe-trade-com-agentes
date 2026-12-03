@@ -85,4 +85,4 @@ The author's own conclusion: 7 sessions is too few to say whether the strategy w
 
 ---
 
-Study project from [ARCKHÉ AI](https://ARCKHÉ AI) · open and free content.
+Study project from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · open and free content.
