@@ -84,4 +84,4 @@ Conclusão do próprio autor: 7 pregões é pouco para dizer se a estratégia fu
 
 ---
 
-Projeto de estudo do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-trade-com-agentes) · conteúdo aberto e gratuito.
+Projeto de estudo do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-trade-com-agentes/) · conteúdo aberto e gratuito.
